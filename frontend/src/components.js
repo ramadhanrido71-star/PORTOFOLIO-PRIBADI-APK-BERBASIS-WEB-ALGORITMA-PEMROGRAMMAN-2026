@@ -2,15 +2,12 @@
 export function renderNavbar(activePage) {
   const header = document.querySelector("#site-header");
 
-  if (!header) {
-    console.error("Elemen #site-header tidak ditemukan");
-    return;
-  }
+  if (!header) return;
 
   header.innerHTML = `
     <nav class="navbar">
       <a href="./index.html" class="logo">
-        RIDHO<span>.</span>
+       </span> PORTOFOLIO</span>
       </a>
 
       <div class="nav-links">
@@ -24,9 +21,19 @@ export function renderNavbar(activePage) {
           About
         </a>
 
+        <a href="./skills.html"
+          class="${activePage === "skills" ? "active" : ""}">
+          Skills
+        </a>
+
         <a href="./projects.html"
           class="${activePage === "projects" ? "active" : ""}">
           Projects
+        </a>
+
+        <a href="./education.html"
+          class="${activePage === "education" ? "active" : ""}">
+          Education
         </a>
 
         <a href="./contact.html"
@@ -34,13 +41,11 @@ export function renderNavbar(activePage) {
           Contact
         </a>
       </div>
-
-      <a href="./contact.html" class="nav-button">
-        Let's Talk ↗
-      </a>
     </nav>
   `;
 }
+
+
 
 export function renderFooter() {
   const footer = document.querySelector("#site-footer");
@@ -52,7 +57,7 @@ export function renderFooter() {
 
   footer.innerHTML = `
     <div class="footer-content">
-      <h2>RIDHO<span>.</span></h2>
+      <h2>Mrs<span>.</span></h2>
 
       <p>Learning, Building, and Growing.</p>
 
